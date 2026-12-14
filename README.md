@@ -6,4 +6,4 @@
 
 在 `index.html` 中更新文字。双语内容使用相邻的 `data-lang="zh"` 和 `data-lang="en"` 标签。样式在 `styles.css`，语言切换由 `language.js` 处理。运行 `python -m http.server 8000` 可在本地预览。站点直接由 GitHub Pages 从 `main` 的根目录发布，无需构建。
 
-首屏机械臂图片为生成的概念图。Bricolage Grotesque 字体按 [SIL Open Font License](assets/bricolage-OFL.txt) 分发。
+KUKA 项目中的实物参考图来自 Xiliu Yang、Felix Amtsberg 和 Achim Menges 的论文 [Embracing failures: empowering user interventions in robotic prefabrication with augmented reality](https://link.springer.com/article/10.1007/s41693-025-00157-x#Fig2)（2025，图 2）。原图按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权，此处缩小并转换为 WebP。
