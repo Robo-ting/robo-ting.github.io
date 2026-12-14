@@ -3,23 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="王尉廷（Weiting Wang）的个人主页。浙江大学硕士在读，关注具身智能、机器人操作和强化学习运动控制。">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="王尉廷（Weiting Wang）的个人主页。浙江大学土木工程硕士在读，关注具身智能、机器人操作与运动控制。">
+  <meta name="theme-color" content="#f5f7fb">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Weiting Wang · Robotics &amp; Embodied AI">
-  <meta property="og:description" content="王尉廷 · 具身智能、机器人操作与运动控制。Research and projects in embodied AI, manipulation, and locomotion.">
+  <meta property="og:description" content="王尉廷 · 具身智能、机器人操作与运动控制。Embodied AI, robotic manipulation, and locomotion.">
   <meta property="og:url" content="https://robo-ting.github.io/">
   <link rel="canonical" href="https://robo-ting.github.io/">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="stylesheet" href="styles.css">
   <title>王尉廷 · 具身智能与机器人</title>
   <script src="language.js" blocking="render"></script>
+  <script src="projects.js" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main"><span lang="zh-CN" data-lang="zh">跳到主要内容</span><span lang="en" data-lang="en">Skip to content</span></a>
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" lang="en" href="#top">Weiting Wang</a>
+      <a class="wordmark" lang="en" href="#top"><span class="wordmark-mark" aria-hidden="true">W</span> Weiting Wang</a>
       <nav class="site-nav" aria-label="页面导航">
         <a href="#about"><span lang="zh-CN" data-lang="zh">简介</span><span lang="en" data-lang="en">About</span></a>
         <a href="#projects"><span lang="zh-CN" data-lang="zh">项目</span><span lang="en" data-lang="en">Projects</span></a>
@@ -34,82 +35,156 @@
     </div>
   </header>
 
-  <main id="main">
-    <section class="wrap about" id="about" aria-labelledby="about-title">
-      <h1 id="about-title"><span lang="zh-CN" data-lang="zh">王尉廷</span><span lang="en" data-lang="en">Weiting Wang</span></h1>
-      <p class="affiliation"><span lang="en" data-lang="zh">Weiting Wang</span><span lang="zh-CN" data-lang="en">王尉廷</span> · <span lang="zh-CN" data-lang="zh">浙江大学硕士在读</span><span lang="en" data-lang="en">M.S. student at Zhejiang University</span></p>
-      <p class="intro"><span lang="zh-CN" data-lang="zh">我关注具身智能，主要做视觉语言动作模型（VLA）、机器人操作与强化学习运动控制，以及学习策略的真机部署。</span><span lang="en" data-lang="en">I work on embodied AI, with a focus on vision-language-action models for manipulation, reinforcement learning for locomotion, and deploying learned policies on real robots.</span></p>
-      <p class="about-links"><a href="https://github.com/Robo-ting">GitHub</a></p>
+  <main class="wrap" id="main">
+    <section class="intro-layout" id="about" aria-labelledby="about-title">
+      <div class="profile">
+        <div class="profile-mark" aria-hidden="true">WW</div>
+        <div class="identity">
+          <h1 id="about-title"><span lang="zh-CN" data-lang="zh">王尉廷</span><span lang="en" data-lang="en">Weiting Wang</span></h1>
+          <p class="profile-alternate"><span lang="en" data-lang="zh">Weiting Wang</span><span lang="zh-CN" data-lang="en">王尉廷</span></p>
+          <p class="affiliation"><span lang="zh-CN" data-lang="zh">浙江大学 · 硕士在读</span><span lang="en" data-lang="en">Master’s student · Zhejiang University</span></p>
+        </div>
+        <a class="profile-link" href="https://github.com/Robo-ting">GitHub <span>@Robo-ting</span></a>
+        <div class="research-interests">
+          <h2><span lang="zh-CN" data-lang="zh">研究兴趣</span><span lang="en" data-lang="en">Research interests</span></h2>
+          <ul class="tags">
+            <li>VLA</li>
+            <li>Sim-to-Real</li>
+            <li><span lang="zh-CN" data-lang="zh">运动控制</span><span lang="en" data-lang="en">Locomotion</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="intro-main">
+        <div class="research">
+          <p class="eyebrow"><span lang="zh-CN" data-lang="zh">具身智能与机器人</span><span lang="en" data-lang="en">Robotics &amp; Embodied AI</span></p>
+          <h2><span lang="zh-CN" data-lang="zh">研究机器人操作与运动控制，<span class="accent">并在真机上验证。</span></span><span lang="en" data-lang="en">Learning robot policies and <span class="accent">testing them on hardware.</span></span></h2>
+          <p class="bio"><span lang="zh-CN" data-lang="zh">我是浙江大学土木工程硕士生，研究兴趣是视觉语言动作模型（VLA）、机器人操作与强化学习运动控制。</span><span lang="en" data-lang="en">I’m a master’s student in civil engineering at Zhejiang University. My interests span vision-language-action models, robotic manipulation, and reinforcement learning for locomotion.</span></p>
+          <p class="bio"><span lang="zh-CN" data-lang="zh">我做过双臂操作策略部署、Lite3 四足机器人仿真到真机迁移，以及面向木构加工的工业机械臂运动规划。</span><span lang="en" data-lang="en">I’ve worked on deploying manipulation policies on dual-arm robots, transferring locomotion policies to a Lite3 quadruped, and planning motions for industrial timber fabrication.</span></p>
+        </div>
+
+        <section class="spotlight" aria-labelledby="spotlight-title">
+          <div class="spotlight-header">
+            <h2 id="spotlight-title"><span lang="zh-CN" data-lang="zh">项目亮点</span><span lang="en" data-lang="en">Project highlights</span></h2>
+            <div class="spotlight-tabs" hidden>
+              <button type="button" id="tab-fast" data-panel="highlight-fast">π0-FAST</button>
+              <button type="button" id="tab-kuka" data-panel="highlight-kuka">KUKA KR210</button>
+            </div>
+          </div>
+
+          <article class="highlight-panel" id="highlight-fast">
+            <div class="highlight-copy">
+              <p class="highlight-meta"><time datetime="2026-01">2026.01</time>–<time datetime="2026-03">2026.03</time> <span lang="zh-CN" data-lang="zh">· 操作策略</span><span lang="en" data-lang="en">· Manipulation policy</span></p>
+              <h3><span lang="zh-CN" data-lang="zh">复现与评测 π0-FAST</span><span lang="en" data-lang="en">Reproducing π0-FAST</span></h3>
+              <p><span lang="zh-CN" data-lang="zh">在 LIBERO 基准上测试操作策略，分析任务失败和泛化表现。</span><span lang="en" data-lang="en">Evaluated the manipulation policy on LIBERO and investigated failures and generalization.</span></p>
+              <a href="#project-fast"><span lang="zh-CN" data-lang="zh">项目详情</span><span lang="en" data-lang="en">Project details</span></a>
+            </div>
+            <div class="evaluation">
+              <p><span lang="zh-CN" data-lang="zh">LIBERO 评测范围</span><span lang="en" data-lang="en">LIBERO evaluation scope</span></p>
+              <dl>
+                <div><dt><span lang="zh-CN" data-lang="zh">操作任务</span><span lang="en" data-lang="en">Manipulation tasks</span></dt><dd>40</dd></div>
+                <div><dt><span lang="zh-CN" data-lang="zh">策略试验</span><span lang="en" data-lang="en">Policy rollouts</span></dt><dd>2,000</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="highlight-panel" id="highlight-kuka">
+            <div class="highlight-copy">
+              <p class="highlight-meta"><span lang="zh-CN" data-lang="zh">开源 · 运动规划</span><span lang="en" data-lang="en">Open source · Motion planning</span></p>
+              <h3><span lang="zh-CN" data-lang="zh">KUKA KR210 木构仿真</span><span lang="en" data-lang="en">KUKA KR210 for timber fabrication</span></h3>
+              <p><span lang="zh-CN" data-lang="zh">在 RViz 中设定目标，用 MoveIt 2 规划轨迹，并在 Gazebo 中执行。</span><span lang="en" data-lang="en">Set targets in RViz, planned trajectories with MoveIt 2, and executed them in Gazebo.</span></p>
+              <div class="highlight-links">
+                <a href="https://github.com/Robo-ting/ros2_moveit2_kuka_kr210"><span lang="zh-CN" data-lang="zh">开源代码</span><span lang="en" data-lang="en">Source code</span></a>
+                <a href="#project-kuka"><span lang="zh-CN" data-lang="zh">项目详情</span><span lang="en" data-lang="en">Project details</span></a>
+              </div>
+            </div>
+            <figure class="project-photo">
+              <img src="assets/kuka-kr210.webp" lang="en" alt="A KUKA robotic arm beside two people assembling a timber wall" width="650" height="377" loading="lazy" decoding="async">
+              <figcaption><span lang="zh-CN" data-lang="zh">KR210-R3100-2 实物参考</span><span lang="en" data-lang="en">KR210-R3100-2 reference photo</span> · <a href="https://link.springer.com/article/10.1007/s41693-025-00157-x#Fig2">Yang et al., 2025</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC&nbsp;BY&nbsp;4.0</a></figcaption>
+            </figure>
+          </article>
+        </section>
+      </div>
     </section>
 
-    <section class="wrap section" id="projects" aria-labelledby="projects-title">
+    <section class="section" id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title"><span lang="zh-CN" data-lang="zh">代表项目</span><span lang="en" data-lang="en">Selected projects</span></h2>
       <div class="project-list">
-        <article class="project project-with-photo">
-          <div>
-            <h3><span lang="zh-CN" data-lang="zh">KUKA KR210 木构机器人仿真</span><span lang="en" data-lang="en">KUKA KR210 for timber fabrication</span></h3>
-            <p><span lang="zh-CN" data-lang="zh">搭建面向木结构加工研究的机械臂仿真。用 RViz 设定目标位姿，通过 MoveIt 2 规划关节轨迹，并在 Gazebo 中执行。</span><span lang="en" data-lang="en">Built a simulation setup for timber fabrication research. Set target poses in RViz, planned trajectories with MoveIt 2, and executed them in Gazebo.</span></p>
-            <p class="project-links"><a class="project-link" href="https://github.com/Robo-ting/ros2_moveit2_kuka_kr210"><span lang="zh-CN" data-lang="zh">开源代码</span><span lang="en" data-lang="en">Source code</span></a></p>
-          </div>
-          <figure class="project-photo">
-            <img src="assets/kuka-kr210.webp" lang="en" alt="A KUKA robotic arm beside two people assembling a timber wall" width="650" height="377" loading="lazy" decoding="async">
-            <figcaption><span lang="zh-CN" data-lang="zh">KUKA KR210-R3100-2 实物图</span><span lang="en" data-lang="en">KUKA KR210-R3100-2 reference photo</span><br><a href="https://link.springer.com/article/10.1007/s41693-025-00157-x#Fig2">Yang et al., 2025, Fig. 2</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC&nbsp;BY&nbsp;4.0</a></figcaption>
-          </figure>
-        </article>
-        <article class="project">
+        <article class="project" id="project-fast">
+          <p class="entry-meta"><time datetime="2026-01">2026.01</time>–<time datetime="2026-03">2026.03</time> · VLA / LIBERO</p>
           <h3><span lang="zh-CN" data-lang="zh">π0-FAST 策略复现与失效分析</span><span lang="en" data-lang="en">Evaluating π0-FAST on LIBERO</span></h3>
-          <p><span lang="zh-CN" data-lang="zh">复现 π0-FAST 机器人操作策略，在 LIBERO 的 40 项任务上运行 2,000 次试验，分析失败案例和策略的泛化表现。</span><span lang="en" data-lang="en">Reproduced the π0-FAST manipulation policy and ran 2,000 rollouts across 40 LIBERO tasks to analyze failures and generalization.</span></p>
+          <p><span lang="zh-CN" data-lang="zh">复现 π0-FAST 操作策略，覆盖 LIBERO 的 40 项任务、共 2,000 次试验，并对失败案例和泛化表现进行分析。</span><span lang="en" data-lang="en">Reproduced the π0-FAST manipulation policy and ran 2,000 rollouts across 40 LIBERO tasks to analyze failures and generalization.</span></p>
+          <p class="entry-links"><a href="https://www.pi.website/research/fast"><span lang="zh-CN" data-lang="zh">原方法</span><span lang="en" data-lang="en">Original FAST method</span></a></p>
+        </article>
+        <article class="project" id="project-kuka">
+          <p class="entry-meta">ROS 2 / MoveIt 2 / Gazebo</p>
+          <h3><span lang="zh-CN" data-lang="zh">KUKA KR210 木构机器人仿真</span><span lang="en" data-lang="en">KUKA KR210 simulation for timber fabrication</span></h3>
+          <p><span lang="zh-CN" data-lang="zh">为木结构加工研究搭建工业机械臂仿真与运动规划环境，支持在 RViz 交互设定目标位姿并在 Gazebo 中执行规划轨迹。</span><span lang="en" data-lang="en">Built an industrial arm simulation and motion planning environment for timber fabrication, with interactive target poses in RViz and trajectory execution in Gazebo.</span></p>
+          <p class="entry-links"><a href="https://github.com/Robo-ting/ros2_moveit2_kuka_kr210"><span lang="zh-CN" data-lang="zh">开源代码</span><span lang="en" data-lang="en">Source code</span></a></p>
         </article>
         <article class="project">
+          <p class="entry-meta"><time datetime="2026-04">2026.04</time>–<time datetime="2026-05">2026.05</time> · FoundationPose</p>
+          <h3><span lang="zh-CN" data-lang="zh">面向双臂抓取的物体六维位姿跟踪</span><span lang="en" data-lang="en">6D object pose tracking for dual-arm grasping</span></h3>
+          <p><span lang="zh-CN" data-lang="zh">将 FoundationPose 的物体位姿估计与跟踪接入双臂抓取流程，并在真机上联调。</span><span lang="en" data-lang="en">Integrated FoundationPose-based object pose estimation and tracking into a dual-arm grasping workflow and tested the integration on hardware.</span></p>
+        </article>
+        <article class="project">
+          <p class="entry-meta">PPO / Isaac Gym / Sim-to-Real</p>
           <h3><span lang="zh-CN" data-lang="zh">Lite3 四足机器人真机迁移</span><span lang="en" data-lang="en">Sim-to-real locomotion on Lite3</span></h3>
-          <p><span lang="zh-CN" data-lang="zh">通过地形课程设计与 PPO 训练四足运动控制策略，并将仿真中学到的策略迁移至 Lite3 机器人。</span><span lang="en" data-lang="en">Trained a quadruped locomotion policy with PPO and a terrain curriculum, then transferred it from simulation to the Lite3 robot.</span></p>
+          <p><span lang="zh-CN" data-lang="zh">通过地形课程和 PPO 训练四足运动控制策略，再将策略从仿真迁移到 Lite3 本体。</span><span lang="en" data-lang="en">Trained a quadruped locomotion policy with PPO and a terrain curriculum, then transferred it from simulation to the Lite3 robot.</span></p>
         </article>
       </div>
     </section>
 
-    <section class="wrap section" id="experience" aria-labelledby="experience-title">
-        <h2 id="experience-title"><span lang="zh-CN" data-lang="zh">实习经历</span><span lang="en" data-lang="en">Experience</span></h2>
-        <ol class="timeline">
-          <li>
-            <p class="dates"><time datetime="2026-07">2026.07</time> <span lang="zh-CN" data-lang="zh">起</span><span lang="en" data-lang="en">onward</span></p>
-            <div><h3><span lang="zh-CN" data-lang="zh">蔚来 NIO</span><span lang="en" data-lang="en">NIO</span></h3>
-              <p class="role"><span lang="zh-CN" data-lang="zh">具身智能算法工程师实习生</span><span lang="en" data-lang="en">Embodied AI Algorithm Intern</span></p>
-              <p><span lang="zh-CN" data-lang="zh">参与工业安全巡检场景的机器人任务分解与技能调度。</span><span lang="en" data-lang="en">Worked on robot task decomposition and skill scheduling for industrial safety inspection.</span></p></div>
-          </li>
-          <li>
-            <p class="dates"><time datetime="2026-03">2026.03</time> – <time datetime="2026-06">2026.06</time></p>
-            <div><h3><span lang="zh-CN" data-lang="zh">无界动力 ANYVERSE</span><span lang="en" data-lang="en">ANYVERSE</span></h3>
-              <p class="role"><span lang="zh-CN" data-lang="zh">算法实习生</span><span lang="en" data-lang="en">Algorithm Intern</span></p>
-              <p><span lang="zh-CN" data-lang="zh">参与 π0.5 策略训练、遥操作数据质检和双臂机器人真机部署。</span><span lang="en" data-lang="en">Worked on π0.5 policy training, quality checks for teleoperation data, and deployment on a dual-arm robot.</span></p></div>
-          </li>
-          <li>
-            <p class="dates"><time datetime="2025-05">2025.05</time> – <time datetime="2025-11">2025.11</time></p>
-            <div><h3><span lang="zh-CN" data-lang="zh">杭州旷行科技</span><span lang="en" data-lang="en">Hangzhou Kuangxing Technology</span></h3>
-              <p class="role"><span lang="zh-CN" data-lang="zh">强化学习算法实习生</span><span lang="en" data-lang="en">Reinforcement Learning Algorithm Intern</span></p>
-              <p><span lang="zh-CN" data-lang="zh">参与 Lite3 在复杂地形下的运动控制，从仿真训练推进到板端部署。</span><span lang="en" data-lang="en">Worked on Lite3 locomotion over challenging terrain, from simulation training to onboard deployment.</span></p></div>
-          </li>
-        </ol>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title"><span lang="zh-CN" data-lang="zh">实习经历</span><span lang="en" data-lang="en">Experience</span></h2>
+      <ol class="timeline">
+        <li>
+          <p class="dates"><time datetime="2026-07">2026.07</time> <span lang="zh-CN" data-lang="zh">起</span><span lang="en" data-lang="en">onward</span></p>
+          <div>
+            <h3><span lang="zh-CN" data-lang="zh">蔚来 NIO</span><span lang="en" data-lang="en">NIO</span></h3>
+            <p class="role"><span lang="zh-CN" data-lang="zh">具身智能算法工程师实习生</span><span lang="en" data-lang="en">Embodied AI Algorithm Intern</span></p>
+            <p><span lang="zh-CN" data-lang="zh">参与工业安全巡检的部署，以及机器人任务分解和技能调度的前期研究。</span><span lang="en" data-lang="en">Worked on industrial safety inspection deployment and early research on robot task decomposition and skill scheduling.</span></p>
+          </div>
+        </li>
+        <li>
+          <p class="dates"><time datetime="2026-03">2026.03</time>–<time datetime="2026-06">2026.06</time></p>
+          <div>
+            <h3><span lang="zh-CN" data-lang="zh">无界动力 ANYVERSE</span><span lang="en" data-lang="en">ANYVERSE</span></h3>
+            <p class="role"><span lang="zh-CN" data-lang="zh">算法实习生</span><span lang="en" data-lang="en">Algorithm Intern</span></p>
+            <p><span lang="zh-CN" data-lang="zh">参与 π0.5 策略训练与遥操作数据质检，负责双臂机器人端侧推理和真机联调。</span><span lang="en" data-lang="en">Contributed to π0.5 policy training and teleoperation data quality checks, and handled on-device inference and integration on a physical dual-arm robot.</span></p>
+          </div>
+        </li>
+        <li>
+          <p class="dates"><time datetime="2025-05">2025.05</time>–<time datetime="2025-11">2025.11</time></p>
+          <div>
+            <h3><span lang="zh-CN" data-lang="zh">杭州旷行科技</span><span lang="en" data-lang="en">Hangzhou Kuangxing Technology</span></h3>
+            <p class="role"><span lang="zh-CN" data-lang="zh">强化学习算法实习生</span><span lang="en" data-lang="en">Reinforcement Learning Algorithm Intern</span></p>
+            <p><span lang="zh-CN" data-lang="zh">负责 Lite3 复杂地形运动控制策略的仿真训练与真机部署。</span><span lang="en" data-lang="en">Led simulation training and hardware deployment for Lite3 locomotion on challenging terrain.</span></p>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <section class="wrap section" id="education" aria-labelledby="education-title">
+    <section class="section" id="education" aria-labelledby="education-title">
       <h2 id="education-title"><span lang="zh-CN" data-lang="zh">教育背景</span><span lang="en" data-lang="en">Education</span></h2>
-      <div class="education-list">
-        <article>
-          <p class="dates"><time datetime="2024">2024</time> – <time datetime="2027">2027</time> <span lang="zh-CN" data-lang="zh">（预计）</span><span lang="en" data-lang="en">(expected)</span></p>
+      <ul class="timeline">
+        <li>
+          <p class="dates"><time datetime="2024-09">2024.09</time>–<time datetime="2027-06">2027.06</time> <span lang="zh-CN" data-lang="zh">（预计）</span><span lang="en" data-lang="en">(expected)</span></p>
           <div><h3><span lang="zh-CN" data-lang="zh">浙江大学</span><span lang="en" data-lang="en">Zhejiang University</span></h3>
-            <p><span lang="zh-CN" data-lang="zh">土木工程硕士</span><span lang="en" data-lang="en">M.S. in Civil Engineering</span></p></div>
-        </article>
-        <article>
-          <p class="dates"><time datetime="2020">2020</time> – <time datetime="2024">2024</time></p>
+            <p><span lang="zh-CN" data-lang="zh">土木工程硕士</span><span lang="en" data-lang="en">Master’s in Civil Engineering</span></p></div>
+        </li>
+        <li>
+          <p class="dates"><time datetime="2020-09">2020.09</time>–<time datetime="2024-06">2024.06</time></p>
           <div><h3><span lang="zh-CN" data-lang="zh">福州大学</span><span lang="en" data-lang="en">Fuzhou University</span></h3>
-            <p><span lang="zh-CN" data-lang="zh">土木工程学士</span><span lang="en" data-lang="en">B.S. in Civil Engineering</span></p></div>
-        </article>
-      </div>
+            <p><span lang="zh-CN" data-lang="zh">土木工程学士</span><span lang="en" data-lang="en">Bachelor’s in Civil Engineering</span></p></div>
+        </li>
+      </ul>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
+      <span lang="en">Weiting Wang</span>
       <a href="#top"><span lang="zh-CN" data-lang="zh">返回顶部</span><span lang="en" data-lang="en">Back to top</span></a>
     </div>
   </footer>
