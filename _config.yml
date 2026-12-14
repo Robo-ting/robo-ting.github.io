@@ -1,0 +1,11 @@
+url: https://robo-ting.github.io
+timezone: Asia/Shanghai
+permalink: /notes/:slug/
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: note

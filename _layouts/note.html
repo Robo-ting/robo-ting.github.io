@@ -1,0 +1,13 @@
+---
+layout: notes
+---
+<article class="note-article">
+  <header class="note-header">
+    <a class="notes-back" href="/notes/">所有随笔</a>
+    <h1>{{ page.title | escape }}</h1>
+    {% include note-dates.html note=page %}
+  </header>
+  <div class="note-prose">
+    {{ content }}
+  </div>
+</article>

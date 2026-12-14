@@ -1,0 +1,28 @@
+---
+layout: notes
+title: 研究随笔
+permalink: /notes/
+---
+<section class="notes-intro" aria-labelledby="notes-title">
+  <div>
+    <h1 id="notes-title">研究随笔</h1>
+    <p>关于研究方向、AI 和机器人的随笔，也记录当时没来得及写下的想法。</p>
+  </div>
+  <a class="notes-write" href="/notes/write/">写随笔</a>
+</section>
+
+{% if site.posts.size > 0 %}
+<ol class="notes-list" aria-label="随笔归档，按记录日期倒序">
+  {% for note in site.posts %}
+  <li class="notes-entry">
+    <article>
+      <h2><a href="{{ note.url | relative_url }}">{{ note.title | escape }}</a></h2>
+      {% include note-dates.html note=note %}
+      <p>{{ note.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}</p>
+    </article>
+  </li>
+  {% endfor %}
+</ol>
+{% else %}
+<p class="notes-empty">第一篇随笔还在路上。</p>
+{% endif %}

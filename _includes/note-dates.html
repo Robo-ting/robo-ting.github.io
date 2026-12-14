@@ -1,0 +1,6 @@
+<ul class="note-dates">
+  <li>记录于 <time datetime="{{ include.note.date | date: '%Y-%m-%d' }}">{{ include.note.date | date: '%Y-%m-%d' }}</time></li>
+  {% if include.note.thought_label %}<li>想法形成于 {{ include.note.thought_label | escape }}</li>{% endif %}
+  {% if include.note.updated_on %}<li>更新于 <time datetime="{{ include.note.updated_on | date: '%Y-%m-%d' }}">{{ include.note.updated_on | date: '%Y-%m-%d' }}</time></li>{% endif %}
+  {% if include.note.topic %}<li class="note-topic">{{ include.note.topic | escape }}</li>{% endif %}
+</ul>

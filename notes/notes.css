@@ -1,0 +1,32 @@
+.notes-header .site-nav a[aria-current='page'] { color: var(--blue-deep); text-decoration: underline; }
+.notes-wrap { width: min(100% - 3rem, 49rem); padding-block: clamp(2.25rem, 6vw, 4.8rem) 4rem; }
+.notes-intro { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: flex-end; gap: 1rem 1.25rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+.notes-intro h1, .note-header h1 { font-size: clamp(2rem, 6vw, 3.35rem); letter-spacing: -.035em; overflow-wrap: anywhere; }
+.notes-intro p { color: var(--muted); margin-top: .55rem; }
+.notes-write { display: inline-flex; align-items: center; justify-content: center; min-height: 2.5rem; padding: .4rem .85rem; border-radius: .4rem; background: var(--blue-deep); color: var(--white); text-decoration: none; font-size: .95rem; font-weight: 650; }
+.notes-write:hover { text-decoration: underline; }
+.notes-empty { padding-block: 1.3rem; color: var(--muted); }
+.notes-list { list-style: none; padding: 0; margin: 0; }
+.notes-entry { padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
+.notes-entry h2 { margin-bottom: .45rem; font-size: 1.35rem; overflow-wrap: anywhere; }
+.notes-entry h2 a { color: var(--ink); }
+.notes-entry p { margin-top: .55rem; color: var(--muted); overflow-wrap: anywhere; }
+.note-dates { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .85rem; padding: 0; margin: 0; list-style: none; color: var(--muted); font-size: .88rem; }
+.note-dates li { overflow-wrap: anywhere; }
+.note-topic { padding: .08rem .4rem; border-radius: .25rem; background: var(--blue-light); color: var(--blue-deep); }
+.note-header { padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
+.notes-back { display: inline-block; margin-bottom: .8rem; font-weight: 650; }
+.note-header .note-dates { margin-top: .7rem; }
+.note-prose { padding-top: 1.6rem; overflow-wrap: anywhere; }
+.note-prose > * + * { margin-top: 1.1rem; }
+.note-prose :is(h2, h3, h4) { margin-top: 1.75rem; }
+.note-prose blockquote { margin-inline: 0; padding-inline-start: 1rem; border-left: 3px solid var(--line); color: var(--muted); }
+.note-prose pre { padding: .85rem; border: 1px solid var(--line); background: var(--white); overflow-x: auto; }
+.note-prose img { margin-inline: auto; max-width: 100%; }
+.note-prose table { display: block; overflow-x: auto; border-collapse: collapse; }
+.note-prose :is(th, td) { padding: .4rem .65rem; border: 1px solid var(--line); }
+
+@media (max-width: 37rem) {
+  .notes-wrap { width: calc(100% - 2.5rem); }
+  .notes-header .site-nav { grid-row: 2; }
+}

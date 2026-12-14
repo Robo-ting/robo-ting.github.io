@@ -26,6 +26,7 @@
         <a href="#projects"><span lang="zh-CN" data-lang="zh">项目</span><span lang="en" data-lang="en">Projects</span></a>
         <a href="#experience"><span lang="zh-CN" data-lang="zh">经历</span><span lang="en" data-lang="en">Experience</span></a>
         <a href="#education"><span lang="zh-CN" data-lang="zh">教育</span><span lang="en" data-lang="en">Education</span></a>
+        <a href="/notes/"><span lang="zh-CN" data-lang="zh">随笔</span><span lang="en" data-lang="en">Notes</span></a>
       </nav>
       <div class="language-control">
         <a href="?lang=en" hreflang="en" lang="en" data-lang="zh" data-switch="en" aria-label="View this page in English">EN</a>
@@ -60,17 +61,35 @@
           <p class="eyebrow"><span lang="zh-CN" data-lang="zh">具身智能与机器人</span><span lang="en" data-lang="en">Robotics &amp; Embodied AI</span></p>
           <h2><span lang="zh-CN" data-lang="zh">研究机器人操作与运动控制，<span class="accent">并在真机上验证。</span></span><span lang="en" data-lang="en">Learning robot policies and <span class="accent">testing them on hardware.</span></span></h2>
           <p class="bio"><span lang="zh-CN" data-lang="zh">我是浙江大学土木工程硕士生，研究兴趣是视觉语言动作模型（VLA）、机器人操作与强化学习运动控制。</span><span lang="en" data-lang="en">I’m a master’s student in civil engineering at Zhejiang University. My interests span vision-language-action models, robotic manipulation, and reinforcement learning for locomotion.</span></p>
-          <p class="bio"><span lang="zh-CN" data-lang="zh">我做过双臂操作策略部署、Lite3 四足机器人仿真到真机迁移，以及面向木构加工的工业机械臂运动规划。</span><span lang="en" data-lang="en">I’ve worked on deploying manipulation policies on dual-arm robots, transferring locomotion policies to a Lite3 quadruped, and planning motions for industrial timber fabrication.</span></p>
+          <p class="bio"><span lang="zh-CN" data-lang="zh">我做过双臂操作策略部署和 Lite3 四足机器人的仿真到真机迁移。现在我也在研究如何用分层系统把大模型的场景理解能力引入工业装配。</span><span lang="en" data-lang="en">I’ve deployed manipulation policies on dual-arm robots and transferred locomotion policies to a Lite3 quadruped. I also study how a layered system can bring foundation models’ scene understanding to industrial assembly.</span></p>
         </div>
 
         <section class="spotlight" aria-labelledby="spotlight-title">
           <div class="spotlight-header">
             <h2 id="spotlight-title"><span lang="zh-CN" data-lang="zh">项目亮点</span><span lang="en" data-lang="en">Project highlights</span></h2>
             <div class="spotlight-tabs" hidden>
+              <button type="button" id="tab-kuka" data-panel="highlight-kuka"><span lang="zh-CN" data-lang="zh">工业装配</span><span lang="en" data-lang="en">Industrial assembly</span></button>
               <button type="button" id="tab-fast" data-panel="highlight-fast">π0-FAST</button>
-              <button type="button" id="tab-kuka" data-panel="highlight-kuka">KUKA KR210</button>
             </div>
           </div>
+
+          <article class="highlight-panel" id="highlight-kuka">
+            <div class="highlight-copy">
+              <p class="highlight-meta"><span lang="zh-CN" data-lang="zh">Robot-Use Agent（RUA）· 工业装配</span><span lang="en" data-lang="en">Robot-use agents · Industrial assembly</span></p>
+              <h3><span lang="zh-CN" data-lang="zh">工业机器人的分层装配系统</span><span lang="en" data-lang="en">Layered robotics for industrial assembly</span></h3>
+              <p><span lang="zh-CN" data-lang="zh">从 KUKA 运动规划仿真和真机接入出发，将场景理解、装配决策与受约束的机器人执行接入同一框架。</span><span lang="en" data-lang="en">Building on KUKA simulation and hardware integration, the framework connects scene understanding, assembly decisions, and constrained robot execution.</span></p>
+              <a href="#project-kuka"><span lang="zh-CN" data-lang="zh">查看项目演进</span><span lang="en" data-lang="en">Explore the project’s evolution</span></a>
+            </div>
+            <div class="evaluation system-stages">
+              <p><span lang="zh-CN" data-lang="zh">分层系统的职责</span><span lang="en" data-lang="en">How the layers work together</span></p>
+              <dl>
+                <div><dt><span lang="zh-CN" data-lang="zh">大模型</span><span lang="en" data-lang="en">Foundation model</span></dt><dd><span lang="zh-CN" data-lang="zh">理解场景</span><span lang="en" data-lang="en">Scene understanding</span></dd></div>
+                <div><dt><span lang="zh-CN" data-lang="zh">规划与决策</span><span lang="en" data-lang="en">Planning and decisions</span></dt><dd><span lang="zh-CN" data-lang="zh">组织装配工序</span><span lang="en" data-lang="en">Assembly sequence</span></dd></div>
+                <div><dt><span lang="zh-CN" data-lang="zh">独立校核</span><span lang="en" data-lang="en">Independent checks</span></dt><dd><span lang="zh-CN" data-lang="zh">检查工艺与安全约束</span><span lang="en" data-lang="en">Process and safety limits</span></dd></div>
+                <div><dt><span lang="zh-CN" data-lang="zh">技能与控制</span><span lang="en" data-lang="en">Skills and control</span></dt><dd><span lang="zh-CN" data-lang="zh">执行并反馈</span><span lang="en" data-lang="en">Execution and feedback</span></dd></div>
+              </dl>
+            </div>
+          </article>
 
           <article class="highlight-panel" id="highlight-fast">
             <div class="highlight-copy">
@@ -88,21 +107,6 @@
             </div>
           </article>
 
-          <article class="highlight-panel" id="highlight-kuka">
-            <div class="highlight-copy">
-              <p class="highlight-meta"><span lang="zh-CN" data-lang="zh">开源 · 运动规划</span><span lang="en" data-lang="en">Open source · Motion planning</span></p>
-              <h3><span lang="zh-CN" data-lang="zh">KUKA KR210 木构仿真</span><span lang="en" data-lang="en">KUKA KR210 for timber fabrication</span></h3>
-              <p><span lang="zh-CN" data-lang="zh">在 RViz 中设定目标，用 MoveIt 2 规划轨迹，并在 Gazebo 中执行。</span><span lang="en" data-lang="en">Set targets in RViz, planned trajectories with MoveIt 2, and executed them in Gazebo.</span></p>
-              <div class="highlight-links">
-                <a href="https://github.com/Robo-ting/ros2_moveit2_kuka_kr210"><span lang="zh-CN" data-lang="zh">开源代码</span><span lang="en" data-lang="en">Source code</span></a>
-                <a href="#project-kuka"><span lang="zh-CN" data-lang="zh">项目详情</span><span lang="en" data-lang="en">Project details</span></a>
-              </div>
-            </div>
-            <figure class="project-photo">
-              <img src="assets/kuka-kr210.webp" lang="en" alt="A KUKA robotic arm beside two people assembling a timber wall" width="650" height="377" loading="lazy" decoding="async">
-              <figcaption><span lang="zh-CN" data-lang="zh">KR210-R3100-2 实物参考</span><span lang="en" data-lang="en">KR210-R3100-2 reference photo</span> · <a href="https://link.springer.com/article/10.1007/s41693-025-00157-x#Fig2">Yang et al., 2025</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC&nbsp;BY&nbsp;4.0</a></figcaption>
-            </figure>
-          </article>
         </section>
       </div>
     </section>
@@ -110,17 +114,45 @@
     <section class="section" id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title"><span lang="zh-CN" data-lang="zh">代表项目</span><span lang="en" data-lang="en">Selected projects</span></h2>
       <div class="project-list">
+        <article class="project" id="project-kuka">
+          <p class="entry-meta"><span lang="zh-CN" data-lang="zh">工业装配 · 软件著作权申请中 · 私有源码</span><span lang="en" data-lang="en">Industrial assembly · Software copyright registration pending · Private source</span></p>
+          <h3><span lang="zh-CN" data-lang="zh">面向工业装配的分层机器人框架</span><span lang="en" data-lang="en">A Layered Robot Framework for Industrial Assembly</span></h3>
+          <p><span lang="zh-CN" data-lang="zh">把 RUA（Robot-Use Agent）的分层思路用于工业装配。多模态大模型理解工件、工位和工序目标，规划模块据此组织装配任务。任务下发前独立检查几何、工艺和安全约束，机器人通过受约束的技能执行并回传状态，供复核和后续改进。</span><span lang="en" data-lang="en">The framework applies a layered robot-use agent approach to industrial assembly. A multimodal foundation model interprets workpieces, workcells, and task goals. A planner organizes assembly tasks, independent checks validate geometric, process, and safety constraints before dispatch, and bounded robot skills report execution status for review and refinement.</span></p>
+          <h4><span lang="zh-CN" data-lang="zh">我的项目演进</span><span lang="en" data-lang="en">How my work evolved</span></h4>
+          <ol class="project-milestones">
+            <li>
+              <p class="dates"><time datetime="2026-03">2026.03</time></p>
+              <div><strong><span lang="zh-CN" data-lang="zh">运动规划与仿真</span><span lang="en" data-lang="en">Motion planning and simulation</span></strong>
+                <p><span lang="zh-CN" data-lang="zh">用 ROS 2、MoveIt 2 和 Gazebo 建立 KUKA KR210 的机器人模型、目标位姿设定与轨迹执行基线。</span><span lang="en" data-lang="en">Built a KUKA KR210 baseline for robot modeling, target pose definition, and trajectory execution with ROS 2, MoveIt 2, and Gazebo.</span></p></div>
+            </li>
+            <li>
+              <p class="dates"><time datetime="2026-11">2026.11</time></p>
+              <div><strong><span lang="zh-CN" data-lang="zh">从仿真走向真机接入</span><span lang="en" data-lang="en">From simulation to hardware integration</span></strong>
+                <p><span lang="zh-CN" data-lang="zh">对接工业机器人控制器，加入工位标定、任务下发和状态反馈，并用模拟控制器验证接口，为真机联调建立基础。</span><span lang="en" data-lang="en">Integrated the industrial robot controller, added workcell calibration, task dispatch, and status feedback, and verified the interfaces with a mock controller to support on-robot commissioning.</span></p></div>
+            </li>
+            <li>
+              <p class="dates"><span lang="zh-CN" data-lang="zh">当前方向</span><span lang="en" data-lang="en">Current direction</span></p>
+              <div><strong><span lang="zh-CN" data-lang="zh">面向工业装配的 RUA 分层框架</span><span lang="en" data-lang="en">A layered RUA framework for industrial assembly</span></strong>
+                <p><span lang="zh-CN" data-lang="zh">借鉴 PhysicalRSI 中高层理解与底层执行的分工，把大模型的场景理解纳入装配流程，由确定性规划和独立校核约束执行。利用过程记录支持故障复核与参数迭代。</span><span lang="en" data-lang="en">Drawing on PhysicalRSI’s separation of reasoning and execution, the framework brings model-based scene understanding into assembly while deterministic planning and independent checks constrain execution. Execution logs support failure review and parameter iteration.</span></p></div>
+            </li>
+          </ol>
+          <div class="project-case">
+            <div>
+              <h4><span lang="zh-CN" data-lang="zh">应用案例 · 预制木构件钉合</span><span lang="en" data-lang="en">Application · Prefabricated timber nailing</span></h4>
+              <p><span lang="zh-CN" data-lang="zh">将板面观测、钉位规划、工艺校核和机器人执行串成一条可追溯的作业链，用于探索分层框架如何响应工件与现场条件的变化。</span><span lang="en" data-lang="en">The nailing application links surface observations, nail position planning, process checks, and robot execution in a traceable workflow to study how the framework handles changes in workpieces and site conditions.</span></p>
+            </div>
+            <figure class="project-photo">
+              <img src="assets/kuka-kr210.webp" lang="en" alt="A KUKA robotic arm beside two people assembling a timber wall" width="650" height="377" loading="lazy" decoding="async">
+              <figcaption><span lang="zh-CN" data-lang="zh">外部案例参考图</span><span lang="en" data-lang="en">Reference photo from an external case study</span> · <a href="https://link.springer.com/article/10.1007/s41693-025-00157-x#Fig2">Yang et al., 2025</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC&nbsp;BY&nbsp;4.0</a></figcaption>
+            </figure>
+          </div>
+          <p class="entry-links"><a href="https://mmlab.hk/research/PhysicalRSI"><span lang="zh-CN" data-lang="zh">研究参考 · 香港大学 MMLab PhysicalRSI</span><span lang="en" data-lang="en">Research reference · HKU MMLab PhysicalRSI</span></a></p>
+        </article>
         <article class="project" id="project-fast">
           <p class="entry-meta"><time datetime="2026-01">2026.01</time>–<time datetime="2026-03">2026.03</time> · VLA / LIBERO</p>
           <h3><span lang="zh-CN" data-lang="zh">π0-FAST 策略复现与失效分析</span><span lang="en" data-lang="en">Evaluating π0-FAST on LIBERO</span></h3>
           <p><span lang="zh-CN" data-lang="zh">复现 π0-FAST 操作策略，覆盖 LIBERO 的 40 项任务、共 2,000 次试验，并对失败案例和泛化表现进行分析。</span><span lang="en" data-lang="en">Reproduced the π0-FAST manipulation policy and ran 2,000 rollouts across 40 LIBERO tasks to analyze failures and generalization.</span></p>
           <p class="entry-links"><a href="https://www.pi.website/research/fast"><span lang="zh-CN" data-lang="zh">原方法</span><span lang="en" data-lang="en">Original FAST method</span></a></p>
-        </article>
-        <article class="project" id="project-kuka">
-          <p class="entry-meta">ROS 2 / MoveIt 2 / Gazebo</p>
-          <h3><span lang="zh-CN" data-lang="zh">KUKA KR210 木构机器人仿真</span><span lang="en" data-lang="en">KUKA KR210 simulation for timber fabrication</span></h3>
-          <p><span lang="zh-CN" data-lang="zh">为木结构加工研究搭建工业机械臂仿真与运动规划环境，支持在 RViz 交互设定目标位姿并在 Gazebo 中执行规划轨迹。</span><span lang="en" data-lang="en">Built an industrial arm simulation and motion planning environment for timber fabrication, with interactive target poses in RViz and trajectory execution in Gazebo.</span></p>
-          <p class="entry-links"><a href="https://github.com/Robo-ting/ros2_moveit2_kuka_kr210"><span lang="zh-CN" data-lang="zh">开源代码</span><span lang="en" data-lang="en">Source code</span></a></p>
         </article>
         <article class="project">
           <p class="entry-meta"><time datetime="2026-04">2026.04</time>–<time datetime="2026-05">2026.05</time> · FoundationPose</p>
